@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinay Poswal | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --brown: #6B4F3B;
+    --dark-brown: #4B3621;
+    --beige: #F5E6D3;
+    --cream: #FFF8F0;
+    --accent: #D2B48C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    background: var(--beige);
+    color: var(--dark-brown);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: var(--brown);
+    color: white;
+    border-radius: 0 0 20px 20px;
+}
+
+nav h2 {
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+}
+
+.hero-text span {
+    color: var(--brown);
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+.hero img {
+    width: 260px;
+    border-radius: 50%;
+    border: 5px solid var(--accent);
+}
+
+/* Button */
+.btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 18px;
+    background: var(--brown);
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--dark-brown);
+}
+
+/* Sections */
+section {
+    padding: 60px 50px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--cream);
+    padding: 20px;
+    border-radius: 20px;
+    width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--brown);
+    color: white;
+    border-radius: 20px 20px 0 0;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>VINAY 🧸</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm <span>Vinay Poswal</span> 😊</h1>
+        <p>B.Tech CSE (AI/ML) Student 🎓 <br>
+        Code lover 💻 | Car enthusiast 🚗</p>
+
+        <a href="#contact" class="btn">Say Hi 👋</a>
+    </div>
+
+    <img src="your-image.jpg" alt="Vinay Photo">
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me 🤎</h2>
+    <p>
+        I am a Computer Science student specializing in Artificial Intelligence and Machine Learning at 
+        Manav Rachna International Institute of Research and Studies. 
+        I enjoy solving problems through code and continuously exploring new technologies.
+        My passion lies in writing clean and efficient code, especially using Python.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills 🧠</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Python 🐍</h3>
+            <p>Primary programming language for problem-solving and development.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI/ML 🤖</h3>
+            <p>Exploring intelligent systems and machine learning concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Dev 🌐</h3>
+            <p>Building responsive and user-friendly websites.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies">
+    <h2>Hobbies 🚗</h2>
+    <p>
+        I have a strong passion for driving and exploring new places, which reflects my curiosity and love for experiences.
+        Alongside this, I genuinely enjoy coding, as it allows me to build, experiment, and continuously improve my technical skills.
+    </p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me 📬</h2>
+    <p>Email: your@email.com</p>
+    <p>GitHub: your-link</p>
+</section>
+
+<footer>
+    <p>Made with ☕ + 💻 by Vinay | 2026 🤎</p>
+</footer>
+
+</body>
+</html>
